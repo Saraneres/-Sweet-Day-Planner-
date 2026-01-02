@@ -1,0 +1,174 @@
+body {
+    background-color: #fcf4f6;
+    background-image: linear-gradient(rgba(252, 244, 246, 0.8), rgba(252, 244, 246, 0.8)), 
+    url('img/Flor\ 01.png'); 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: 'Quicksand', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.planner-card {
+    background: rgba(255, 255, 255, 0.9);
+    width: 380px;
+    border-radius: 40px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(255, 182, 193, 0.4);
+    border: 8px solid #fff5f7;
+    backdrop-filter: blur(5px);
+}
+
+.planner-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.date-badge {
+    background: #ffdae0;
+    color: #ff748c;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+#greeting {
+    color: #ff8fa3;
+    font-size: 1.2rem;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    text-align: center;
+    width: 100%;
+}
+
+h3 {
+    color: #bca0a5;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.focus-section, .todo-section, .habits-section {
+    margin-bottom: 25px;
+}
+
+.focus-input-box input {
+    width: 100%;
+    padding: 12px;
+    border: 2px dashed #ffd1dc;
+    border-radius: 15px;
+    outline: none;
+    color: #888;
+    box-sizing: border-box;
+    background: transparent;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#taskInput {
+    flex: 1;
+    border: 2px solid #ffe4e8;
+    border-radius: 15px;
+    padding: 10px;
+    outline: none;
+    font-family: 'Quicksand', sans-serif;
+}
+
+#addBtn {
+    background: #ffb3c1;
+    border: none;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    background: #ff8fa3;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    background: #fffafa;
+    margin-bottom: 8px;
+    padding: 12px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+    border: 1px solid #fff0f3;
+}
+
+.task-item:hover {
+    transform: scale(1.02);
+    background: #fff0f3;
+}
+
+.task-item input[type="checkbox"] {
+    accent-color: #ff8fa3;
+    margin-right: 12px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.task-item label {
+    color: #777;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ffb3c1;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: auto;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    color: #ff8fa3;
+    transform: scale(1.2);
+}
+
+.water-cups {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.water-cups span {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.water-cups span:hover {
+    transform: translateY(-5px);
+}
